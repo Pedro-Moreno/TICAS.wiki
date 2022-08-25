@@ -1,4 +1,4 @@
-Bem-vindo à TICAS Cursos,
+# Bem-vindo à TICAS Cursos,
 
 Somos uma plataforma de cursinhos online, com aulas ao vivo e gravadas, com acompanhamento de profissionais qualificados. Este projeto foi desenvolvido pelo Pedro e Tiago. 
 
