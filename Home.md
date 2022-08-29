@@ -7,3 +7,6 @@ Pedro é um estudante de Ciência da Computação, hoje trabalha na área de des
 Tiago é um estudante de Ciência da Computação, entusiasta da área de Cyber Security, evoluindo suas técnicas em Java.
 
 Ambos tem como objetivo oferecer uma maior imersão, com baixo investimento, para estudantes que buscam aprimorar suas técnicas e conhecimentos em diversas áreas.
+
+![image](https://user-images.githubusercontent.com/60677791/187108119-04b7bbe6-44c9-4e76-a79e-1abc49d97ad0.png)
+
