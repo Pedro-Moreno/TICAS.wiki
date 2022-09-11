@@ -1,4 +1,4 @@
-# Bem-vindo à TICAS Cursos,
+# Bem-vindo à TICAS Cursos
 
 Somos uma plataforma de cursos online, com aulas ao vivo e gravadas, com acompanhamento de profissionais qualificados. Este projeto foi desenvolvido pelo Pedro e Tiago. Ambos tem como objetivo oferecer uma maior imersão, com baixo investimento, para estudantes que buscam aprimorar suas técnicas e conhecimentos em diversas áreas.
 
