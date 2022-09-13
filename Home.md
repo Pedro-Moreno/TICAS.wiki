@@ -18,7 +18,7 @@ Somos uma plataforma de cursos online, com aulas ao vivo e gravadas, com acompan
 
 Nesta plataforma o aluno solicitará a matéria que é de seu interesse, conectando-se com o professor apto para leciona-la (de acordo com as informações passadas pelo mesmo), será passada a proposta com valores e caso seja aceita será disponibilizado um material com aulas gravadas e aulas ao vivo para agendar.
 
-![image](https://user-images.githubusercontent.com/60677791/187108119-04b7bbe6-44c9-4e76-a79e-1abc49d97ad0.png)
+![ticas](https://user-images.githubusercontent.com/60677791/190027248-2bcd9d20-aee1-424d-b8e8-56e64a81cf8d.png)
 
 # Sobre nós
 
