@@ -20,6 +20,8 @@ Nesta plataforma o aluno solicitará a matéria que é de seu interesse, conecta
 
 ![ticas](https://user-images.githubusercontent.com/60677791/190027248-2bcd9d20-aee1-424d-b8e8-56e64a81cf8d.png)
 
+![ticas_pagamento](https://user-images.githubusercontent.com/60677791/190029319-562a9996-943d-48ad-8a72-51de8e5338ef.png)
+
 # Sobre nós
 
 Pedro é um estudante de Ciência da Computação, hoje trabalha na área de desenvolvimento de regras de negócio em banco de dados para indústrias e revendedores do setor de alumínio. 
