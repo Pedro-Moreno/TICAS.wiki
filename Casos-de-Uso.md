@@ -1,1 +1,1 @@
-![image](https://user-images.githubusercontent.com/60677791/190943859-bf8eb06f-7607-4701-abc3-3e9429340329.png)
+![TICAS - Casos de Uso - Diagrama de caso de uso (1)](https://user-images.githubusercontent.com/60677791/190943904-82b0dcef-fd77-42ce-bddc-da30d61168b5.png)
