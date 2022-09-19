@@ -1,1 +1,1 @@
-![TICAS - Casos de Uso - Diagrama de caso de uso (1)](https://user-images.githubusercontent.com/60677791/190943904-82b0dcef-fd77-42ce-bddc-da30d61168b5.png)
+![TICAS - Casos de Uso - Diagrama de caso de uso](https://user-images.githubusercontent.com/60677791/190943937-fa3b954d-607a-4878-bce8-404ffdd4ff26.jpeg)
