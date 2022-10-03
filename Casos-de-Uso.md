@@ -12,19 +12,19 @@
 
 ### Caso de Avaliação do Sistema - Aluno (Feito por Tiago Caspirro)
 
-![image](https://user-images.githubusercontent.com/84656986/193639094-26455805-8ab1-4794-8e6a-5b287efe304c.png)
+![image](https://user-images.githubusercontent.com/84656986/193666206-8b470921-83af-4509-8e5c-3186ffa11d7a.png)
 
-![image](https://user-images.githubusercontent.com/84656986/193638878-5bdaa3df-70b1-4a3e-b85f-0d07e4c539e6.png)
+![image](https://user-images.githubusercontent.com/84656986/193666287-a025910d-ed3e-4c2e-84a7-d8226358d045.png)
 
-![image](https://user-images.githubusercontent.com/84656986/193638594-1f4ffc94-f064-4170-81ad-0a0f4b8e53ee.png)
+![image](https://user-images.githubusercontent.com/84656986/193666357-a8b8010a-849c-4928-8ed4-a25361e1c6af.png)
 
 ### Caso de Avaliação do professor - Aluno (Feito por Tiago Caspirro)
 
 ![image](https://user-images.githubusercontent.com/84656986/193640202-8140ae7c-e8dd-4d88-9f8b-7e44f585e286.png)
 
-![image](https://user-images.githubusercontent.com/84656986/193640607-afbd41c8-0bad-408b-9c11-a63fceed63d3.png)
+![image](https://user-images.githubusercontent.com/84656986/193666447-28a35d4e-0a22-4cec-a130-6b307d108a12.png)
 
-![image](https://user-images.githubusercontent.com/84656986/193640784-04e39914-cf3f-4d9a-8dcb-9ea7fa535b6e.png)
+![image](https://user-images.githubusercontent.com/84656986/193666518-1710b08c-e39f-4f16-a892-45192b2cee8b.png)
 
 
 
